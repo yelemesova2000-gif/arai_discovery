@@ -1,1 +1,1 @@
-# index.hdml
+# arai_discovery
